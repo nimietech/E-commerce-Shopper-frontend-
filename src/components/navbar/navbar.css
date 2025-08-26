@@ -1,0 +1,109 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 16px;
+    box-shadow:0 1px 3px -2px black;
+}
+
+.nav-logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.nav-logo p{
+   color: #171717;
+   font-size: 36px;
+   font-weight: 600; 
+}
+
+.nav-list{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    color: #626262;
+    gap: 50px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.nav-list li{
+    position: relative;
+    cursor: pointer;
+}
+
+.nav-list li:nth-child(1):before{
+    content:'';
+    background-color: #ff4141;
+    position: absolute;
+    bottom:-15px;
+    left: 0;
+    width: 80%;
+    height: 1px;
+    transform: translateX(5%);
+    border:1px solid #ff4141;
+    border-radius: 20px;
+}
+
+.nav-list li::before{
+    content:'';
+    background-color: #ff4141;
+    position: absolute;
+    bottom:-15px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    transform: translateX(5%);   
+}
+
+.nav-list li.active::before{
+    width: 80%;
+    border:1px solid #ff4141;
+    border-radius: 20px; 
+}
+
+.nav-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+}
+
+.nav-login button{
+    background-color: white;
+    width: 155px;
+    height: 55px;
+    border: 1px solid #7a7a7a;
+    border-radius: 75px;
+    outline: none;
+    font-size: 20px;
+    font-weight: 500;
+    color:#515151;
+    cursor: pointer;
+}
+
+.nav-login button:active{
+    background-color: #f3f3ff;
+}
+
+
+.nav-login .cart-count{
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -35px;
+    margin-left: -55px;
+    border-radius: 11px;
+    font-size: 14px;
+    background: red;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-list li .link{
+    text-decoration: none;
+    color: #626262;
+}

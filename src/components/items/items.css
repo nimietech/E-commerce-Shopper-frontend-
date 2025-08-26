@@ -1,0 +1,47 @@
+.items{
+    border-radius: 20px;
+    /* width: ;   */
+}
+
+.items img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.items:hover{
+    transform: scale(1.05);
+    /* transition only happens when you have hovered on the item */ 
+    transition: 0.6s; 
+}
+
+.items p{
+    margin: 6px 0;
+}
+
+.items-info{
+    text-align: justify;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.items-price{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.new-price{
+    color: #374151;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.old-price{
+    color: #8c8c8c;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
